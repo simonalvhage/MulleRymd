@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Upptäck rymden med Mulle Meck</title>
+<link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+body{display:grid;place-items:center}
+#stage{display:block;touch-action:none}
+body.spelar.egenpekare #stage{cursor:none}
+#cursor{position:fixed;left:0;top:0;pointer-events:none;display:none;transform-origin:0 0}
+#start{position:fixed;font:bold 28px Verdana,sans-serif;padding:.6em 1.4em;border:0;border-radius:14px;background:#ffd21f;color:#222;cursor:pointer}
+#start:disabled{opacity:.6;cursor:wait}
+#start:focus-visible{outline:4px solid #fff}
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas><canvas id="cursor"></canvas>
+<button id="start" disabled>Laddar …</button>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

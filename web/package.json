@@ -1,0 +1,28 @@
+{
+  "name": "mulle-meck-rymden",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "scripts": "tsx tools/build-scripts.ts",
+    "assets": "../tools/.venv/bin/python ../tools/build_assets.py",
+    "dev": "vite --host 127.0.0.1 --port 5199 --strictPort",
+    "build": "npm run scripts && vite build --base=./",
+    "preview": "vite preview --host 127.0.0.1 --port 5199 --strictPort",
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "puppeteer-core": "^24.43.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^4.1.12"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4",
+    "three": "^0.188.0"
+  }
+}
